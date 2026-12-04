@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+</head>
+<body>
+    <h1 align="center" style="color: red;">Registration Form</h1>
+    <hr width="500" color="blue" height="5">
+    <form align="center" action="" method="get">
+        <label for="fname"> Firstname:</label>
+        <input type="text" id="fname" name="box1" >
+    <br><br>
+        <label for="lname"> Lastname:</label>
+        <input type="text" id="lname" name="box2">
+    <br><br>
+        <label for="password">password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password">
+    <br><br>
+        <label for="comments">comments:</label>
+        <textarea name="comments" id="comments" rows="5" cols="30">Enter your comments here</textarea>
+    <br><br>
+    <label for="language">Languages:</label>
+        <input type="checkbox" id="checkbox" name="checkbox">
+        <label for="checkbox">Hindi</label>
+        <input type="checkbox" id="checkbox" name="checkbox">
+        <label for="checkbox">English</label>
+        <input type="checkbox" id="checkbox" name="checkbox">
+        <label for="checkbox">Punjabi</label>
+    <br><br>
+    <label for="gender">Gender:</label>
+        <input type="radio" id="gender" name="gender">
+        <label for="gender">Male</label>
+        <input type="radio" id="gender" name="gender">
+        <label for="gender">Female</label>
+    <br><br>
+    <label for="select">Select Fruit</label>
+        <select name="select fruit" id="dropdown">
+            <option selected value="option1">banana</option>
+            <option value="option2">apple</option>
+            <option value="option3">orange</option>
+        </select>
+    <br><br>
+    <label for="file">Select File:</label>
+        <input type="file" id="file" name="file">
+    <br><br>
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+        <input type="button" value="ok">
+    </form>
+</body>
+</html>
